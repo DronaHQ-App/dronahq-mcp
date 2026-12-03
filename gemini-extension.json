@@ -1,0 +1,11 @@
+{
+  "name": "dronahq",
+  "version": "1.0.0",
+  "description": "Build and manage DronaHQ Studio from Gemini CLI: create and publish Vibe apps, bind connectors, run saved queries and SQL, manage users, groups and access, and build automations.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "dronahq": {
+      "httpUrl": "https://studio.dronahq.com/api/vibe/mcp"
+    }
+  }
+}
