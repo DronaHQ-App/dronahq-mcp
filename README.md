@@ -85,6 +85,9 @@ claude mcp add --transport http dronahq -s user "https://studio.dronahq.com/api/
 
 # OpenAI Codex (after adding the server to ~/.codex/config.toml)
 codex mcp login dronahq
+
+# Gemini CLI (then run /mcp auth dronahq)
+gemini extensions install https://github.com/dronahq/dronahq-mcp
 ```
 
 ## What the agent can do
@@ -160,12 +163,13 @@ Twenty `automation_*` tools create, edit, test, and publish automations in the s
 
 ## Agent instructions
 
-Both files give the agent the same guidance: never put secrets in source, read the schema before writing SQL, have app code call saved operations instead of raw SQL, and check in before publishing.
+These files give the agent the same guidance: never put secrets in source, read the schema before writing SQL, have app code call saved operations instead of raw SQL, and check in before publishing.
 
 | File | Use it in |
 |---|---|
 | [rules/AGENTS.md](rules/AGENTS.md) | Paste into your project's `AGENTS.md` (Codex, GitHub Copilot, Cursor, Zed, Gemini CLI, and others), `CLAUDE.md` (Claude Code), `GEMINI.md`, or `.github/copilot-instructions.md`. |
 | [rules/dronahq-vibe.mdc](rules/dronahq-vibe.mdc) | Copy into `.cursor/rules/`. |
+| [GEMINI.md](GEMINI.md) | Loaded automatically by the Gemini CLI extension ([gemini-extension.json](gemini-extension.json)). Same guidance, plus how to sign in. |
 
 ## Security and governance
 

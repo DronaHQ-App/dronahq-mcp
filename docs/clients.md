@@ -18,7 +18,7 @@ The first time a client connects, the server answers `401` and the client opens 
 | Claude Code | [`claude mcp add`](#claude-code) |
 | ChatGPT | [Developer mode connector](#chatgpt) |
 | OpenAI Codex | [`config.toml`](#openai-codex) |
-| Gemini CLI | [`settings.json`](#gemini-cli) |
+| Gemini CLI | [Extension or `settings.json`](#gemini-cli) |
 | GitHub Copilot CLI | [`mcp-config.json`](#github-copilot-cli) |
 | Windsurf | [`mcp_config.json`](#windsurf) |
 | Zed | [`settings.json`](#zed) |
@@ -115,7 +115,13 @@ codex mcp login dronahq
 
 ## Gemini CLI
 
-Add this to `~/.gemini/settings.json`, or to `.gemini/settings.json` in a project:
+Install the extension, which adds the server and a short context file:
+
+```bash
+gemini extensions install https://github.com/dronahq/dronahq-mcp
+```
+
+Or add this to `~/.gemini/settings.json`, or to `.gemini/settings.json` in a project:
 
 ```json
 {
