@@ -90,6 +90,12 @@ codex mcp login dronahq
 gemini extensions install https://github.com/dronahq/dronahq-mcp
 ```
 
+### MCP Registry
+
+DronaHQ MCP is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.dronahq/dronahq-mcp`. Clients and catalogues that read the registry can find and add it by that name. To see the current listing, open [the latest version's entry](https://registry.modelcontextprotocol.io/v0/servers/io.github.dronahq%2Fdronahq-mcp/versions/latest).
+
+New versions are published by the [Publish to MCP Registry](.github/workflows/publish-mcp.yml) workflow. To release one, set `version` in [server.json](server.json), merge it to `main`, then push a matching tag such as `v1.0.2`.
+
 ## What the agent can do
 
 The server exposes 64 tools. Names are what `tools/list` returns, and parameters are on each tool's input schema. [docs/tools.md](docs/tools.md) lists every tool and marks which ones are read-only. Owners and admins can use every connector in the workspace. Creators only see connectors granted to them or their group, and they cannot add connectors or run raw queries that change data.
@@ -203,7 +209,7 @@ Once the client shows as connected:
 
 ## What's in this repository
 
-This repository holds documentation and client configuration. The server runs inside DronaHQ Studio, so there is no server code to build or install here. [server.json](server.json) describes the hosted server for the [official MCP Registry](https://registry.modelcontextprotocol.io), and [.cursor-plugin/](.cursor-plugin/) holds the Cursor plugin manifest.
+This repository holds documentation and client configuration. The server runs inside DronaHQ Studio, so there is no server code to build or install here. [server.json](server.json) describes the hosted server for the [official MCP Registry](https://registry.modelcontextprotocol.io), where it is published as [`io.github.dronahq/dronahq-mcp`](#mcp-registry), and [.cursor-plugin/](.cursor-plugin/) holds the Cursor plugin manifest.
 
 ## License
 
