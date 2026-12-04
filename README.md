@@ -79,6 +79,10 @@ Most clients only need the server name and URL:
 
 Config file locations and field names vary by client. Step-by-step setup for each one is in [docs/clients.md](docs/clients.md), and copy-paste configs are in [examples/](examples/).
 
+### MCP Registry
+
+DronaHQ MCP is listed in the [official MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.DronaHQ-App/dronahq-mcp`. Clients and catalogues that read the registry can find and add it by that name. To see the current listing, open [the latest version's entry](https://registry.modelcontextprotocol.io/v0/servers/io.github.DronaHQ-App%2Fdronahq-mcp/versions/latest).
+
 ```bash
 # Claude Code
 claude mcp add --transport http dronahq -s user "https://studio.dronahq.com/api/vibe/mcp"
@@ -203,7 +207,7 @@ Once the client shows as connected:
 
 ## What's in this repository
 
-This repository holds documentation and client configuration. The server runs inside DronaHQ Studio, so there is no server code to build or install here. [server.json](server.json) describes the hosted server for the [official MCP Registry](https://registry.modelcontextprotocol.io), and [.cursor-plugin/](.cursor-plugin/) holds the Cursor plugin manifest.
+This repository holds documentation and client configuration. The server runs inside DronaHQ Studio, so there is no server code to build or install here. [server.json](server.json) describes the hosted server for the [official MCP Registry](https://registry.modelcontextprotocol.io), where it is published as [`io.github.DronaHQ-App/dronahq-mcp`](#mcp-registry), and [.cursor-plugin/](.cursor-plugin/) holds the Cursor plugin manifest.
 
 ## License
 
