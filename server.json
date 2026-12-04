@@ -3,8 +3,8 @@
   "name": "io.github.DronaHQ-App/dronahq-mcp",
   "title": "DronaHQ",
   "description": "Build and publish governed internal apps on your databases and APIs, without exposing credentials.",
-  "version": "1.0.0",
-  "websiteUrl": "https://github.com/dronahq/dronahq-mcp",
+  "version": "1.0.1",
+  "websiteUrl": "https://www.dronahq.com/mcp/",
   "repository": {
     "url": "https://github.com/dronahq/dronahq-mcp",
     "source": "github"
