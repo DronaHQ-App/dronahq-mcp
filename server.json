@@ -1,12 +1,12 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.dronahq/dronahq-mcp",
+  "name": "io.github.HarshDronaHQ/dronahq-mcp",
   "title": "DronaHQ",
   "description": "Build and publish governed internal apps on your databases and APIs, without exposing credentials.",
   "version": "1.0.0",
-  "websiteUrl": "https://github.com/dronahq/dronahq-mcp",
+  "websiteUrl": "https://github.com/HarshDronaHQ/dronahq-mcp",
   "repository": {
-    "url": "https://github.com/dronahq/dronahq-mcp",
+    "url": "https://github.com/HarshDronaHQ/dronahq-mcp",
     "source": "github"
   },
   "remotes": [
